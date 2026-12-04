@@ -16,3 +16,4 @@ bazel-*
 CODE_REVIEW.md
 *.claude
 .mcp.json
+__pycache__/
