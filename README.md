@@ -31,7 +31,6 @@ Simulation/
 │       ├── CannonBall.cpp
 │       ├── Simulation.cpp
 │       ├── sim_bindings.cpp # nanobind module definition
-│       └── main.cpp         # Standalone C++ demo: 1000 random balls in parallel
 └── sim_py/
     ├── BUILD.bazel          # run_simulation (app), test_simulation (tests)
     ├── run_simulation.py    # Dash UI
@@ -64,10 +63,7 @@ Run the tests:
 bazel test //sim_py:test_simulation
 ```
 
-Run the standalone C++ batch demo:
-```bash
-bazel run //sim_cpp:main
-```
+
 
 ## 🐍 Python API
 
